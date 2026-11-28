@@ -31,6 +31,34 @@
    ]
   },
   {
+   "art": "VHP612438",
+   "name": "Анталия Бланко",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 182.88,
+    "tver": 288.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612438",
+   "is_new": true,
+   "photos": [
+    "01.9c6b983f",
+    "02.a249ffaa",
+    "03.ee5065a7",
+    "04.efdde2a3",
+    "05.f2e05a41",
+    "06.f6c7e14c",
+    "07.2efe1717",
+    "08.525b2706",
+    "09.92aad1a3",
+    "10.a86f7a40"
+   ]
+  },
+  {
    "art": "VHF612802",
    "name": "Асфальт Грей",
    "format": "60×120",
@@ -1972,23 +2000,6 @@
     "05.6ec5192a",
     "06.4dba3d32"
    ]
-  },
-  {
-   "art": "VHP612438",
-   "name": "Анталия Бланко",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 182.88,
-    "tver": 288.0,
-    "msk_res": 0.0,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612438",
-   "is_new": true,
-   "photos": []
   },
   {
    "art": "VHP612443",
