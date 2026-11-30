@@ -172,7 +172,7 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 241.92,
+    "msk": 224.64,
     "tver": 137.52,
     "msk_res": 25.92,
     "tver_res": 0.0
@@ -1209,10 +1209,11 @@
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600865",
    "is_new": false,
    "photos": [
-    "01.696c6088",
-    "02.d2aaf1ac",
-    "03.6aa71c49",
-    "04.a1cebb2a"
+    "01.5e6cd025",
+    "02.6d3cd9fd",
+    "03.8e029e58",
+    "04.048e6c6e",
+    "05.f03753e9"
    ]
   },
   {
