@@ -11,7 +11,7 @@
    "stock": {
     "msk": 187.92,
     "tver": 1224.72,
-    "msk_res": 23.04,
+    "msk_res": 0.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612038",
@@ -148,7 +148,7 @@
    "stock": {
     "msk": 108.72,
     "tver": 1088.64,
-    "msk_res": 24.48,
+    "msk_res": 0.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612503",
@@ -172,9 +172,9 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 197.28,
+    "msk": 180.0,
     "tver": 137.52,
-    "msk_res": 25.92,
+    "msk_res": 43.2,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHFZ612810",
@@ -227,7 +227,7 @@
    "stock": {
     "msk": 0.0,
     "tver": 0.0,
-    "msk_res": 247.68,
+    "msk_res": 226.08,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612135",
@@ -252,9 +252,9 @@
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
     "msk": 144.0,
-    "tver": 360.0,
+    "tver": 224.64,
     "msk_res": 0.0,
-    "tver_res": 0.0
+    "tver_res": 135.36
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612857",
    "is_new": true,
@@ -354,32 +354,6 @@
    ]
   },
   {
-   "art": "VHP612441",
-   "name": "Дженнифер Скай",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 72.0,
-    "tver": 144.0,
-    "msk_res": 0.0,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612441",
-   "is_new": false,
-   "photos": [
-    "01.5ed05093",
-    "02.cabbf9c4",
-    "03.0a41abed",
-    "04.597868e8",
-    "05.6c574112",
-    "06.97cdaa9f",
-    "07.9b6985cc",
-    "08.4c5da7ff"
-   ]
-  },
-  {
    "art": "VHF612816",
    "name": "Каро Вайт",
    "format": "60×120",
@@ -442,9 +416,9 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 163.44,
+    "msk": 137.52,
     "tver": 175.68,
-    "msk_res": 60.48,
+    "msk_res": 25.92,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612390",
@@ -495,9 +469,9 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 100.8,
+    "msk": 77.76,
     "tver": 360.0,
-    "msk_res": 43.2,
+    "msk_res": 0.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612822",
@@ -625,7 +599,7 @@
    "stock": {
     "msk": 0.0,
     "tver": 0.0,
-    "msk_res": 263.52,
+    "msk_res": 218.88,
     "tver_res": 28.08
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612808",
@@ -649,7 +623,7 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 102.24,
+    "msk": 93.6,
     "tver": 258.48,
     "msk_res": 120.96,
     "tver_res": 0.0
@@ -675,7 +649,7 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 250.56,
+    "msk": 218.88,
     "tver": 110.16,
     "msk_res": 0.0,
     "tver_res": 0.0
@@ -776,7 +750,7 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 138.24,
+    "msk": 112.32,
     "tver": 81.68,
     "msk_res": 57.6,
     "tver_res": 0.0
@@ -821,6 +795,32 @@
    ]
   },
   {
+   "art": "VHP612441",
+   "name": "Элона Оникс",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 72.0,
+    "tver": 144.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612441",
+   "is_new": false,
+   "photos": [
+    "01.5ed05093",
+    "02.cabbf9c4",
+    "03.0a41abed",
+    "04.597868e8",
+    "05.6c574112",
+    "06.97cdaa9f",
+    "07.9b6985cc",
+    "08.4c5da7ff"
+   ]
+  },
+  {
    "art": "VHM612805",
    "name": "Эмперадор",
    "format": "60×120",
@@ -828,9 +828,9 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 100.8,
+    "msk": 0.0,
     "tver": 0.0,
-    "msk_res": 56.16,
+    "msk_res": 128.16,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHM612805",
@@ -856,9 +856,9 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 150.48,
+    "msk": 137.88,
     "tver": 87.84,
-    "msk_res": 12.6,
+    "msk_res": 25.2,
     "tver_res": 93.6
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHJ600015",
@@ -883,9 +883,9 @@
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
     "msk": 68.76,
-    "tver": 124.56,
-    "msk_res": 73.8,
-    "tver_res": 140.4
+    "tver": 66.96,
+    "msk_res": 66.6,
+    "tver_res": 198.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHJ600014",
    "is_new": false,
@@ -1102,8 +1102,8 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 213.48,
-    "tver": 1017.0,
+    "msk": 181.08,
+    "tver": 549.0,
     "msk_res": 0.0,
     "tver_res": 0.0
    },
@@ -1133,9 +1133,9 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 33.12,
-    "tver": 142.2,
-    "msk_res": 63.0,
+    "msk": 126.72,
+    "tver": 48.6,
+    "msk_res": 36.0,
     "tver_res": 140.4
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600132",
@@ -1175,9 +1175,9 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 67.32,
-    "tver": 691.2,
-    "msk_res": 41.4,
+    "msk": 157.32,
+    "tver": 597.6,
+    "msk_res": 45.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600096",
@@ -1224,9 +1224,9 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 176.4,
+    "msk": 102.6,
     "tver": 2527.2,
-    "msk_res": 0.0,
+    "msk_res": 12.6,
     "tver_res": 46.8
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600849",
@@ -1278,7 +1278,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 142.92,
+    "msk": 139.32,
     "tver": 1855.8,
     "msk_res": 93.6,
     "tver_res": 0.0
@@ -1330,7 +1330,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 213.12,
+    "msk": 81.72,
     "tver": 1609.92,
     "msk_res": 0.0,
     "tver_res": 0.0
@@ -1356,7 +1356,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 122.76,
+    "msk": 115.56,
     "tver": 1488.96,
     "msk_res": 0.0,
     "tver_res": 0.0
@@ -1436,7 +1436,7 @@
    "stock": {
     "msk": 345.6,
     "tver": 2824.92,
-    "msk_res": 5.4,
+    "msk_res": 0.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600228",
@@ -1562,8 +1562,8 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 34.2,
-    "tver": 757.8,
+    "msk": 174.6,
+    "tver": 617.4,
     "msk_res": 99.0,
     "tver_res": 423.0
    },
@@ -1589,7 +1589,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 250.92,
+    "msk": 128.52,
     "tver": 655.2,
     "msk_res": 0.0,
     "tver_res": 93.6
@@ -1641,8 +1641,8 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 11.16,
-    "tver": 712.8,
+    "msk": 108.36,
+    "tver": 525.6,
     "msk_res": 0.0,
     "tver_res": 0.0
    },
@@ -1669,7 +1669,7 @@
    "stock": {
     "msk": 93.24,
     "tver": 439.2,
-    "msk_res": 50.4,
+    "msk_res": 0.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600813",
@@ -1694,7 +1694,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 182.1,
+    "msk": 147.9,
     "tver": 950.4,
     "msk_res": 0.0,
     "tver_res": 187.2
@@ -1719,7 +1719,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 128.52,
+    "msk": 124.92,
     "tver": 374.4,
     "msk_res": 63.0,
     "tver_res": 0.0
@@ -1747,7 +1747,7 @@
    "stock": {
     "msk": 149.04,
     "tver": 1585.08,
-    "msk_res": 32.4,
+    "msk_res": 0.0,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600822",
@@ -1827,7 +1827,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 149.76,
+    "msk": 126.36,
     "tver": 984.6,
     "msk_res": 0.0,
     "tver_res": 0.0
