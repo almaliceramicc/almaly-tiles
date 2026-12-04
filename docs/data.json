@@ -354,6 +354,32 @@
    ]
   },
   {
+   "art": "VHP612441",
+   "name": "Дженнифер Скай",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 144.0,
+    "tver": 72.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612441",
+   "is_new": false,
+   "photos": [
+    "01.8891077e",
+    "02.bd695d59",
+    "03.de33cc8a",
+    "04.b7240cd2",
+    "05.387a0d9b",
+    "06.15203aa8",
+    "07.5c1592fc",
+    "08.2e5e1afb"
+   ]
+  },
+  {
    "art": "VHF612816",
    "name": "Каро Вайт",
    "format": "60×120",
@@ -361,7 +387,7 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 115.2,
+    "msk": 73.44,
     "tver": 250.56,
     "msk_res": 0.0,
     "tver_res": 0.0
@@ -649,7 +675,7 @@
    "packing": "1 уп-2шт-1,44м2-28,8 кг",
    "pallet": "1пал-72м2-50уп-1440кг",
    "stock": {
-    "msk": 218.88,
+    "msk": 208.8,
     "tver": 110.16,
     "msk_res": 0.0,
     "tver_res": 0.0
@@ -792,32 +818,6 @@
     "06.1f717fda",
     "07.2424dea3",
     "08.4ebc5dd5"
-   ]
-  },
-  {
-   "art": "VHP612441",
-   "name": "Элона Оникс",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 144.0,
-    "tver": 72.0,
-    "msk_res": 0.0,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612441",
-   "is_new": false,
-   "photos": [
-    "01.5ed05093",
-    "02.cabbf9c4",
-    "03.0a41abed",
-    "04.597868e8",
-    "05.6c574112",
-    "06.97cdaa9f",
-    "07.9b6985cc",
-    "08.4c5da7ff"
    ]
   },
   {
@@ -1562,7 +1562,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 172.8,
+    "msk": 169.2,
     "tver": 617.4,
     "msk_res": 99.0,
     "tver_res": 423.0
@@ -1641,7 +1641,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 201.96,
+    "msk": 183.96,
     "tver": 432.0,
     "msk_res": 0.0,
     "tver_res": 0.0
