@@ -40,7 +40,7 @@
    "stock": {
     "msk": 0.0,
     "tver": 0.0,
-    "msk_res": 231.68,
+    "msk_res": 259.04,
     "tver_res": 72.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612438",
@@ -56,6 +56,35 @@
     "08.c435b518",
     "09.f595d153",
     "10.52bd27b0"
+   ]
+  },
+  {
+   "art": "VHP612443",
+   "name": "Армани Браун",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 109.28,
+    "tver": 72.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612443",
+   "is_new": true,
+   "photos": [
+    "01.5ab2843d",
+    "02.8a2ccb08",
+    "03.6d1d6205",
+    "04.e27b1b71",
+    "05.677ea781",
+    "06.e71964bf",
+    "07.14622ac4",
+    "08.a6d546cd",
+    "09.5388d392",
+    "10.23cfe3fe",
+    "11.a41a4519"
    ]
   },
   {
@@ -227,7 +256,7 @@
    "stock": {
     "msk": 52.2,
     "tver": 0.0,
-    "msk_res": 103.68,
+    "msk_res": 195.84,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612135",
@@ -878,7 +907,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 178.92,
+    "msk": 175.32,
     "tver": 0.0,
     "msk_res": 25.2,
     "tver_res": 93.6
@@ -1042,7 +1071,7 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 171.36,
+    "msk": 142.56,
     "tver": 1986.84,
     "msk_res": 0.0,
     "tver_res": 46.8
@@ -1186,9 +1215,9 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 123.12,
+    "msk": 103.32,
     "tver": 545.4,
-    "msk_res": 23.4,
+    "msk_res": 43.2,
     "tver_res": 46.8
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600096",
@@ -1626,9 +1655,9 @@
    "packing": "1 уп-5 шт-1,8 м2-36кг",
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
-    "msk": 92.88,
+    "msk": 85.68,
     "tver": 91.08,
-    "msk_res": 0.0,
+    "msk_res": 68.4,
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600289",
@@ -2011,23 +2040,6 @@
     "05.212b7220",
     "06.b4f76445"
    ]
-  },
-  {
-   "art": "VHP612443",
-   "name": "Армани Браун",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 109.28,
-    "tver": 72.0,
-    "msk_res": 0.0,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612443",
-   "is_new": true,
-   "photos": []
   },
   {
    "art": "VHP612444",
