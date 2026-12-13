@@ -1311,6 +1311,32 @@
    ]
   },
   {
+   "art": "VHP600309",
+   "name": "Армани",
+   "format": "60×60",
+   "surface": "Глянец",
+   "packing": "1 уп-5 шт-1,8 м2-36кг",
+   "pallet": "1пал-46,8м2-26 уп-936кг",
+   "stock": {
+    "msk": 0.0,
+    "tver": 468.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600309",
+   "is_new": true,
+   "photos": [
+    "01.525b105e",
+    "02.fa3a85c6",
+    "03.6648cc58",
+    "04.d40329ea",
+    "05.7d41b43b",
+    "06.826f01c5",
+    "07.b787ca6f",
+    "08.d7c11d5e"
+   ]
+  },
+  {
    "art": "VHF600801",
    "name": "Асфальт Грей Лайт",
    "format": "60×60",
@@ -2140,23 +2166,6 @@
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612132",
-   "is_new": true,
-   "photos": []
-  },
-  {
-   "art": "VHP600309",
-   "name": "Армани",
-   "format": "60×60",
-   "surface": "Глянец",
-   "packing": "1 уп-5 шт-1,8 м2-36кг",
-   "pallet": "1пал-46,8м2-26 уп-936кг",
-   "stock": {
-    "msk": 0.0,
-    "tver": 468.0,
-    "msk_res": 0.0,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600309",
    "is_new": true,
    "photos": []
   },
