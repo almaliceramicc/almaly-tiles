@@ -460,6 +460,34 @@
    ]
   },
   {
+   "art": "VHP612439",
+   "name": "Кристал Оникс",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 147.44,
+    "tver": 194.4,
+    "msk_res": 28.8,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612439",
+   "is_new": true,
+   "photos": [
+    "01.97899328",
+    "02.dce4a420",
+    "03.be4bc47e",
+    "04.26ee51e0",
+    "05.17a800e4",
+    "06.35fb3ebd",
+    "07.6b043b9a",
+    "08.d06a02bf",
+    "09.ddd00add",
+    "10.d7bd7fd9"
+   ]
+  },
+  {
    "art": "VHP612440",
    "name": "Латина",
    "format": "60×120",
@@ -2081,23 +2109,6 @@
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612444",
-   "is_new": true,
-   "photos": []
-  },
-  {
-   "art": "VHP612439",
-   "name": "Кристал Оникс",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 147.44,
-    "tver": 194.4,
-    "msk_res": 28.8,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612439",
    "is_new": true,
    "photos": []
   },
