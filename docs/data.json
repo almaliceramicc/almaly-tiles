@@ -646,6 +646,30 @@
    ]
   },
   {
+   "art": "VHP612442",
+   "name": "Мишель Голд",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 121.52,
+    "tver": 360.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612442",
+   "is_new": true,
+   "photos": [
+    "01.6d9130aa",
+    "02.714ec519",
+    "03.2b63d669",
+    "04.bb71fd6d",
+    "05.20e61d28",
+    "06.3b4bddbb"
+   ]
+  },
+  {
    "art": "VHP612039",
    "name": "Оливия Грей",
    "format": "60×120",
@@ -1630,7 +1654,7 @@
    "pallet": "1пал-46,8м2-26 уп-936кг",
    "stock": {
     "msk": 150.48,
-    "tver": 1762.92,
+    "tver": 1432.92,
     "msk_res": 0.0,
     "tver_res": 0.0
    },
@@ -2126,23 +2150,6 @@
     "tver_res": 0.0
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612800",
-   "is_new": true,
-   "photos": []
-  },
-  {
-   "art": "VHP612442",
-   "name": "Мишель Голд",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 121.52,
-    "tver": 360.0,
-    "msk_res": 0.0,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612442",
    "is_new": true,
    "photos": []
   },
