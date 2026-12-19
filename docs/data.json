@@ -406,32 +406,6 @@
    ]
   },
   {
-   "art": "VHP612441",
-   "name": "Элона Оникс",
-   "format": "60×120",
-   "surface": "Глянец",
-   "packing": "1 уп-2шт-1,44м2-28,8 кг",
-   "pallet": "1пал-72м2-50уп-1440кг",
-   "stock": {
-    "msk": 116.64,
-    "tver": 414.72,
-    "msk_res": 4.32,
-    "tver_res": 0.0
-   },
-   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612441",
-   "is_new": false,
-   "photos": [
-    "01.c63a95cb",
-    "02.8e3395d3",
-    "03.99bfb0d0",
-    "04.871a0dcf",
-    "05.d90b0916",
-    "06.a93cca82",
-    "07.34e11c7a",
-    "08.1f787beb"
-   ]
-  },
-  {
    "art": "VHF612816",
    "name": "Каро Вайт",
    "format": "60×120",
@@ -947,6 +921,32 @@
     "06.e5e60ca6",
     "07.157b35fe",
     "08.4437f8b1"
+   ]
+  },
+  {
+   "art": "VHP612838",
+   "name": "Элона Оникс",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 0.0,
+    "tver": 0.0,
+    "msk_res": 0.0,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612838",
+   "is_new": true,
+   "photos": [
+    "01.c63a95cb",
+    "02.8e3395d3",
+    "03.99bfb0d0",
+    "04.871a0dcf",
+    "05.d90b0916",
+    "06.a93cca82",
+    "07.34e11c7a",
+    "08.1f787beb"
    ]
   },
   {
@@ -2144,6 +2144,23 @@
     "05.212b7220",
     "06.b4f76445"
    ]
+  },
+  {
+   "art": "VHP612441",
+   "name": "Дженнифер Скай",
+   "format": "60×120",
+   "surface": "Глянец",
+   "packing": "1 уп-2шт-1,44м2-28,8 кг",
+   "pallet": "1пал-72м2-50уп-1440кг",
+   "stock": {
+    "msk": 110.88,
+    "tver": 414.72,
+    "msk_res": 4.32,
+    "tver_res": 0.0
+   },
+   "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612441",
+   "is_new": false,
+   "photos": []
   },
   {
    "art": "VHP612444",
