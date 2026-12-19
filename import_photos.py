@@ -38,6 +38,29 @@ def norm(s):
     return " ".join(s.replace("Х", "X").split())
 
 
+def hkey(s):
+    """Заголовок колонки без учёта регистра, лишних пробелов и BOM."""
+    return " ".join(str(s or "").replace("\ufeff", "").replace("\xa0", " ").split()).upper()
+
+
+class Row(dict):
+    """Строка таблицы: колонки ищутся по нормализованному заголовку (hkey)."""
+    def __getitem__(self, key):
+        return super().__getitem__(hkey(key))
+
+    def get(self, key, default=None):
+        return super().get(hkey(key), default)
+
+    def __contains__(self, key):
+        return super().__contains__(hkey(key))
+
+
+def ci_rows(reader):
+    """Строки csv.DictReader с ключами, нормализованными через hkey."""
+    for row in reader:
+        yield Row({hkey(k): ("" if v is None else v) for k, v in row.items() if k is not None})
+
+
 def catalog():
     """(название, формат) -> артикул; только артикулы из arts.txt."""
     want = {a.strip().upper().translate(CYR)
@@ -45,7 +68,7 @@ def catalog():
             if a.strip() and not a.startswith("#")}
     out = {}
     for f in (ROOT / "data").glob("*.csv"):
-        for row in csv.DictReader(f.open(encoding="utf-8")):
+        for row in ci_rows(csv.DictReader(f.open(encoding="utf-8"))):
             art, name = row["Артикулы"].strip(), row["НАЗВАНИЯ"].strip()
             if art and name and art.upper().translate(CYR) in want:
                 out[(norm(name), norm(row["ФОРМАТ"]))] = art
