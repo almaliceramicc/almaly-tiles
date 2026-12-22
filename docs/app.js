@@ -173,6 +173,7 @@ async function renderTile() {
           <dl class="spec">
             <dt>Формат</dt><dd>${t.format} см</dd>
             <dt>Поверхность</dt><dd>${esc(t.surface)}</dd>
+            ${t.faces ? `<dt>Количество лиц</dt><dd>${t.faces}</dd>` : ''}
             <dt>В упаковке</dt><dd>${packText(t)}</dd>
             <dt>Паллета</dt><dd>${palletText(t)}</dd>
           </dl>

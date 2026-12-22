@@ -1,0 +1,494 @@
+[
+ {
+  "sku": "VHP612438",
+  "name": "АНТАЛИЯ БЛАНКО - ANTALYA BLANCO",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612443",
+  "name": "АРМАНИ БРАУН - ARMANI BROWN",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612038",
+  "name": "АЙС СНОУ - ICE SNOW",
+  "format": "60x120",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP612444",
+  "name": "ИРИНА КРЕМ - IRINA CREAM",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612808",
+  "name": "ОРО ВАЙТ - ORO WHITE",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612887",
+  "name": "ОНИКС КЛОУД - ONYX CLOUD",
+  "format": "60x120",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP612039",
+  "name": "ОЛИВИЯ ГРЕЙ - OLIVIA GRAY",
+  "format": "60x120",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP612439",
+  "name": "КРИСТАЛ ОНИКС - CRYSTAL ONYX",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612440",
+  "name": "ЛАТИНА - LATINA",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612390",
+  "name": "ЛЕЙЛА - LEYLA",
+  "format": "60x120",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP612810",
+  "name": "ЛИАМ КРЕМ ПОЛИШ NEW",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612392",
+  "name": "ЛЕМУР БИАНКО - LEMUR BIANCO",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612442",
+  "name": "МИШЕЛЬ ГОЛД - MICHELLE GOLD",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612826",
+  "name": "МИНЕРАЛ ГРЕЙ - MINERAL GRAY",
+  "format": "60x120",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP612813",
+  "name": "МИНЕРАЛ БРАУН - MINERAL BROWN NEW",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612800",
+  "name": "МИРРОР ВАЙТ - MIRROR WHITE",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHP612037",
+  "name": "ПАТРИЦИЯ - PATRICIA",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP612042",
+  "name": "СТОУН КРЕМ - STONE CREAM",
+  "format": "60x120",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP612838",
+  "name": "ЭЛОНА ОНИКС - ELONA ONYX NEW",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF612801",
+  "name": "АСФАЛЬТ ГРЕЙ ЛАЙТ - ASPHALT GRAY LIGHT",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612501",
+  "name": "БЕТОН ЛАЙТ - BETON LIGHT",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612503",
+  "name": "БЕТОН ГРЕЙ - BETON GRAY",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612158",
+  "name": "ВУД НЕВАДА - WOOD NEVADA NEW",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612133",
+  "name": "ВУД ЧИКАГО БРАУН - WOOD CHICAGO BROWN",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF612134",
+  "name": "ВУД ФЛОРИДА - WOOD FLORIDA",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612135",
+  "name": "ВУД КАЛИФОРНИЯ - WOOD CALIFORNIA",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612857",
+  "name": "ВУД МОНТАНО - WOOD MONTANO",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612114",
+  "name": "ГАЛИНА ГРЕЙ-GALINA GRAY МАТ",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612000",
+  "name": "МИРРОР ВАЙТ МАТ - MIRROR WHITE МАТ NEW",
+  "format": "60x120",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF612816",
+  "name": "КАРО ВАЙТ-KARO WHITE",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF612822",
+  "name": "ЛИАМ КРЕМ МАТ-LIAM CREAM MAT",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF612131",
+  "name": "СИРИУС - SIRIUS",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF612823",
+  "name": "ТОМАС ГРЕЙ - THOMAS GRAY",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF612122",
+  "name": "ТРАВЕРТИН-TRAVERTIN",
+  "format": "60x120",
+  "site_faces": 3
+ },
+ {
+  "sku": "VHF612132",
+  "name": "ЭЛИС - ALICE",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHR612004",
+  "name": "СКАЙЛИ - SKYLI",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHM612805",
+  "name": "ЭМПЕРАДОР-EMPERADOR",
+  "format": "60x120",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600309",
+  "name": "АРМАНИ - ARMANI",
+  "format": "60x60",
+  "site_faces": 8
+ },
+ {
+  "sku": "VHP600806",
+  "name": "АЛЯСКА - ALASKA",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600157",
+  "name": "АЛЯСКА БЕЖ - ALASKA BEJ",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP600003",
+  "name": "АРИЭЛЬ - ARIEL",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600865",
+  "name": "ГЕОРГИЯ ПОЛИШ - GEORGIA POLYSH",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP600274",
+  "name": "ДЖОЗЕФИНА ПОЛИШ - JOSEPHINA POLISH",
+  "format": "60x60",
+  "site_faces": 6
+ },
+ {
+  "sku": "VHP600307",
+  "name": "ЛАТИНА ВАЙТ - LATINA WHITE",
+  "format": "60x60",
+  "site_faces": 8
+ },
+ {
+  "sku": "VHP600288",
+  "name": "ЛУНА ГРЕЙ ЛАЙТ-LUNA GRAY LIGHT",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600325",
+  "name": "ЛУНА КРЕМ - LUNA CREAM NEW",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600326",
+  "name": "ЛУНА БЕЖ - LUNA BEJ NEW",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600502",
+  "name": "ЛИЛИ ВАЙТ-LILI WHITE",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600810",
+  "name": "ЛИАМ КРЕМ ПОЛИШ - LIAM CREAM POLYSH",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600132",
+  "name": "ЛИЛИЯ БЕЖ - LILIA BEJ",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP600000",
+  "name": "МИРРОР ВАЙТ - MIRROR WHITE",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHP600826",
+  "name": "МИНЕРАЛ ГРЕЙ - MINERAL GRAY",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600813",
+  "name": "МИНЕРАЛ БРАУН - MINERAL BROWN",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHP600311",
+  "name": "ОРЛАНДО ОНИКС - ORLANDO ONYX",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600822",
+  "name": "РОУЗ ОНИКС - ROSE ONYX",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600801",
+  "name": "СТАТУАРИО - STATUARIO",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHP600310",
+  "name": "ШЕЛЛИ - SHELLY",
+  "format": "60x60",
+  "site_faces": 8
+ },
+ {
+  "sku": "VHF600096",
+  "name": "АРИЗОНА - ARIZONA",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF600801",
+  "name": "АСФАЛЬТ ГРЕЙ ЛАЙТ - ASPHALT GRAY LIGHT",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600503",
+  "name": "БЕТОН ГРЕЙ - BETON GRAY",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600501",
+  "name": "БЕТОН ЛАЙТ - BETON LIGHT",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600849",
+  "name": "ВЕРМОНТ ГРЕЙ - VERMONT GRAY",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF600850",
+  "name": "ГЕОРГИЯ - GEORGIA",
+  "format": "60x60",
+  "site_faces": 3
+ },
+ {
+  "sku": "VHFZ600837",
+  "name": "ГРАФИТ БЛЕК-GRAFIT BLACK",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600822",
+  "name": "НЕПТУН - NEPTUN",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600085С",
+  "name": "ОРО ВАЙТ - ORO WHITE",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF600252",
+  "name": "ОНИКС ГРЕЙ МАТ-ONYX GRAY MAT",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF600818",
+  "name": "ИВОРИ СТОУН - IVORY STONE",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600268",
+  "name": "ЗЕВС ГРЕЙ ЛАЙТ - ZEUS GREY LIGHT NEW",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHF600851",
+  "name": "ЛИАМ КРЕМ - LIAM CREAM",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHF600249",
+  "name": "ТРАВЕРТИН-TRAVERTIN",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF600080",
+  "name": "ТЕРРАЦИО ГРЕЙ - TERRACIO GRAY",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600272",
+  "name": "СИРИУС ДАРК - SIRIUS DARK NEW",
+  "format": "60x60",
+  "site_faces": 8
+ },
+ {
+  "sku": "VHF600007",
+  "name": "СОЛЬ-ПЕРЕЦ - SALT PEPPER",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600228",
+  "name": "ЕВА ВАЙТ - EVA WHITE",
+  "format": "60x60",
+  "site_faces": 5
+ },
+ {
+  "sku": "VHF600229",
+  "name": "ФЛЭШСТОУН - FLASHSTONE",
+  "format": "60x60",
+  "site_faces": 1
+ },
+ {
+  "sku": "VHF600270",
+  "name": "ЭЛИС ГРЕЙ - ALICE GREY NEW",
+  "format": "60x60",
+  "site_faces": 8
+ },
+ {
+  "sku": "VHF600271",
+  "name": "ЭЛИС КРЕМ - ALICE CREAM NEW",
+  "format": "60x60",
+  "site_faces": 8
+ },
+ {
+  "sku": "VHF600285",
+  "name": "ВУД КАРОЛИНА-WOOD KAROLINA NEW",
+  "format": "60x60",
+  "site_faces": 3
+ },
+ {
+  "sku": "VHJ600015",
+  "name": "АКАЦИЯ КАРВИНГ - ACASIA CARVING",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHJ600014",
+  "name": "АРГАНИЯ КАРВИНГ - ARGANIA CARVING",
+  "format": "60x60",
+  "site_faces": 4
+ },
+ {
+  "sku": "VHJ600005",
+  "name": "ПАТРИЦИЯ СТОУН КАРВИНГ - PATRICIA STONE CARVING",
+  "format": "60x60",
+  "site_faces": 5
+ }
+]

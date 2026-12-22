@@ -16,6 +16,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612038",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.14c9134f",
     "02.96b6825b",
@@ -45,6 +46,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612438",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.ded52858",
     "02.dc0880bf",
@@ -73,6 +75,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612443",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.5ab2843d",
     "02.8a2ccb08",
@@ -155,6 +158,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612801",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.580e47cd",
     "02.61a63385",
@@ -182,6 +186,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612503",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.1791b369",
     "02.f14253a2",
@@ -234,6 +239,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612501",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.4b779883",
     "02.07bd31eb",
@@ -261,6 +267,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612135",
    "is_new": true,
+   "faces": 1,
    "photos": [
     "01.fa601ca6",
     "02.e3336cab",
@@ -287,6 +294,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612857",
    "is_new": true,
+   "faces": 1,
    "photos": [
     "01.a1ec1c65",
     "02.d45c2f33",
@@ -313,6 +321,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612158",
    "is_new": true,
+   "faces": 1,
    "photos": [
     "01.bd32f69a",
     "02.9b9a63a2",
@@ -335,6 +344,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612134",
    "is_new": true,
+   "faces": 1,
    "photos": [
     "01.a52687a8",
     "02.fa4f1cd0",
@@ -358,6 +368,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612133",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.cd0fa0b1",
     "02.eaaac938",
@@ -393,6 +404,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612114",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.ea297f5d",
     "02.6a3d541a",
@@ -420,6 +432,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612444",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.bff8b724",
     "02.60a56e3c",
@@ -446,6 +459,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612816",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.d848349d",
     "02.677dff5a",
@@ -474,6 +488,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612439",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.97899328",
     "02.dce4a420",
@@ -502,6 +517,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612440",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.f487f1e8",
     "02.708bab08",
@@ -529,6 +545,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612390",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.ff8c830f",
     "02.5dda0c7f",
@@ -554,6 +571,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612392",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.da27be19",
     "02.9061b4ea",
@@ -581,6 +599,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612822",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.959a6ebe",
     "02.1dceee17",
@@ -608,6 +627,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612826",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.d0b6a8e8",
     "02.5f726f4b",
@@ -634,6 +654,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612800",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.4db1c14a",
     "02.c291fa36",
@@ -660,6 +681,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612442",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.6d9130aa",
     "02.714ec519",
@@ -684,6 +706,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612039",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.d6e5223e",
     "02.5e449ca2",
@@ -707,6 +730,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612887",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.e721d0e4",
     "02.4352ecd5",
@@ -733,6 +757,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612808",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.a194b10c",
     "02.ac32bb6e",
@@ -759,6 +784,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612037",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.f025bb16",
     "02.36ac354b",
@@ -811,6 +837,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHR612004",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.4ed5bb20",
     "02.3bd1c45f",
@@ -837,6 +864,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612042",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.24fd285b",
     "02.92f9b3b6",
@@ -860,6 +888,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612823",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.b3f0d351",
     "02.57d6671a",
@@ -886,6 +915,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612122",
    "is_new": false,
+   "faces": 3,
    "photos": [
     "01.68afa83a",
     "02.e6775b18",
@@ -938,6 +968,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612132",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.6d2ba657",
     "02.2e604d6c",
@@ -964,6 +995,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP612838",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.c63a95cb",
     "02.8e3395d3",
@@ -990,6 +1022,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHM612805",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.9a2cfe03",
     "02.38b8137e",
@@ -1018,6 +1051,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHJ600015",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.152fc385",
     "02.4522dca8",
@@ -1044,6 +1078,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHJ600014",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.dbc3d300",
     "02.9d3a0c9f",
@@ -1156,6 +1191,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHJ600005",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.f4ed2bec",
     "02.d9719eb5",
@@ -1182,6 +1218,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600806",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.e8dce4b5",
     "02.96f6cc34",
@@ -1207,6 +1244,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600502",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.351e1ac5",
     "02.e5b8b503",
@@ -1235,6 +1273,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600801",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.81245e65",
     "02.8e2dcbb7",
@@ -1264,6 +1303,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600157",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.b0789a30",
     "02.ddc44a10",
@@ -1295,6 +1335,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600132",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.4f032d2e",
     "02.25b73084",
@@ -1326,6 +1367,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600096",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.048d642d",
     "02.7038a3b0",
@@ -1352,6 +1394,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600865",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.ddc46b0c",
     "02.f6fdd659",
@@ -1375,6 +1418,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600849",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.21e394f5",
     "02.fbae18db",
@@ -1401,6 +1445,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600003",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.738f37d2",
     "02.e605e5db",
@@ -1429,6 +1474,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600309",
    "is_new": true,
+   "faces": 8,
    "photos": [
     "01.525b105e",
     "02.fa3a85c6",
@@ -1455,6 +1501,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600801",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.21810a6c",
     "02.26e91049",
@@ -1481,6 +1528,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600503",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.8302a769",
     "02.729f0365",
@@ -1507,6 +1555,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600501",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.acebd816",
     "02.d8b1cef4",
@@ -1533,6 +1582,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600850",
    "is_new": false,
+   "faces": 3,
    "photos": [
     "01.fcc44732",
     "02.9022c6c2",
@@ -1559,6 +1609,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHFZ600837",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.d2ac2218",
     "02.c5a9175b",
@@ -1585,6 +1636,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600274",
    "is_new": false,
+   "faces": 6,
    "photos": [
     "01.5f4fac91",
     "02.efb4e5dc",
@@ -1611,6 +1663,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600228",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.817079ef",
     "02.fe0658d1",
@@ -1663,6 +1716,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600268",
    "is_new": true,
+   "faces": 4,
    "photos": [
     "01.d07c35ef",
     "02.71a9ec6c",
@@ -1690,6 +1744,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600818",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.a204afeb",
     "02.c3949fe5",
@@ -1738,6 +1793,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600851",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.8e051ce9",
     "02.c91ec2e6",
@@ -1766,6 +1822,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600810",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.d697c615",
     "02.5bb1fe9f",
@@ -1818,6 +1875,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600288",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.843b66dd",
     "02.9e89e7ff",
@@ -1844,6 +1902,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600813",
    "is_new": false,
+   "faces": 4,
    "photos": [
     "01.529600cb",
     "02.ea814e66",
@@ -1871,6 +1930,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600826",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.6a3bb412",
     "02.ab526770",
@@ -1896,6 +1956,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600000",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.5ddbea58",
     "02.0d749f17",
@@ -1922,6 +1983,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600822",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.2a65f73a",
     "02.24966fb1",
@@ -1948,6 +2010,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600252",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.f7c9dadd",
     "02.0ab3b9a4",
@@ -1978,6 +2041,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600085C",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.0e299683",
     "02.81109789",
@@ -2004,6 +2068,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600822",
    "is_new": true,
+   "faces": 5,
    "photos": [
     "01.a27612f5",
     "02.cb4c0e2e",
@@ -2031,6 +2096,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600007",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.b81852f5",
     "02.6d483fc7",
@@ -2057,6 +2123,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600080",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.b6350b17",
     "02.d2c28c82",
@@ -2084,6 +2151,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600249",
    "is_new": false,
+   "faces": 5,
    "photos": [
     "01.421a0e2e",
     "02.d1aacf6f",
@@ -2109,6 +2177,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600229",
    "is_new": false,
+   "faces": 1,
    "photos": [
     "01.623bc588",
     "02.8f450bc7",
@@ -2203,6 +2272,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612800",
    "is_new": true,
+   "faces": 1,
    "photos": []
   },
   {
@@ -2220,6 +2290,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF612131",
    "is_new": true,
+   "faces": 5,
    "photos": []
   },
   {
@@ -2237,6 +2308,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600307",
    "is_new": true,
+   "faces": 8,
    "photos": []
   },
   {
@@ -2254,6 +2326,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600311",
    "is_new": true,
+   "faces": 5,
    "photos": []
   },
   {
@@ -2271,6 +2344,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600272",
    "is_new": true,
+   "faces": 8,
    "photos": []
   },
   {
@@ -2305,6 +2379,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHP600310",
    "is_new": true,
+   "faces": 8,
    "photos": []
   },
   {
@@ -2322,6 +2397,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600270",
    "is_new": true,
+   "faces": 8,
    "photos": []
   },
   {
@@ -2339,6 +2415,7 @@
    },
    "url": "https://almaliceramicc.github.io/almaly-tiles/tile.html?a=VHF600271",
    "is_new": true,
+   "faces": 8,
    "photos": []
   }
  ]

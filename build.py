@@ -7,7 +7,7 @@
 Список карточек (arts.txt) и фото присылает дилерский портал. Ночной запуск
 этого скрипта читает arts.txt, но не возвращает в него строки из Google-таблицы.
 """
-import csv, hashlib, json, shutil, textwrap, unicodedata
+import csv, hashlib, json, re, shutil, textwrap, unicodedata
 from pathlib import Path
 
 import qrcode
@@ -89,6 +89,50 @@ def wanted_arts(path):
     return {a.strip().upper().translate(CYR) for a in lines if a.strip() and not a.startswith("#")}
 
 
+def sku_key(s):
+    """Артикул без учёта регистра, пробелов и кириллических двойников."""
+    return "".join(str(s).split()).upper().translate(CYR)
+
+
+def fmt_key(s):
+    return norm(s).replace("Х", "X").replace("×", "X").replace(" ", "")
+
+
+def ru_name(s):
+    """Русская часть названия: латиница и NEW отбрасываются, повтор слова снимается."""
+    text = unicodedata.normalize("NFC", str(s)).upper().replace("Ё", "Е")
+    words = []
+    for w in re.findall(r"[А-Я0-9]+", text):
+        if w != "NEW" and w not in words:
+            words.append(w)
+    return " ".join(words)
+
+
+def attach_faces(tiles):
+    """Количество лиц из faces.json: сначала sku, иначе название + формат.
+    Берём site_faces — в нём уже учтено правило +1 для 2/3/4 лиц."""
+    path = ROOT / "faces.json"
+    if not path.exists():
+        return
+    by_sku = {sku_key(t["art"]): t for t in tiles}
+    used = set()
+    pending = []
+    for item in json.loads(path.read_text(encoding="utf-8")):
+        tile = by_sku.get(sku_key(item["sku"]))
+        if tile:
+            tile["faces"] = int(item["site_faces"])
+            used.add(sku_key(tile["art"]))
+        else:
+            pending.append(item)
+    for item in pending:
+        want_fmt, want_name = fmt_key(item["format"]), ru_name(item["name"])
+        cands = [t for t in tiles if sku_key(t["art"]) not in used
+                 and fmt_key(t["format"]) == want_fmt and ru_name(t["name"]) == want_name]
+        if len(cands) == 1:
+            cands[0]["faces"] = int(item["site_faces"])
+            used.add(sku_key(cands[0]["art"]))
+
+
 def catalog():
     """Только артикулы из arts.txt; данные и остатки — из таблицы."""
     want = wanted_arts(ROOT / "arts.txt")
@@ -125,6 +169,7 @@ def catalog():
     lost = want - {t["art"].upper().translate(CYR) for t in tiles}
     if lost:
         print("Нет в таблице (карточки не будет):", ", ".join(sorted(lost)))
+    attach_faces(tiles)
     return tiles
 
 
